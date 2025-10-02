@@ -1,0 +1,74 @@
+$myBorder: 1px solid #DFD4DF;
+$hoverBg: #E9F0F5;
+$inactiveText: #F2F3F7;
+$inactiveBg: #D5D4DF;
+$activeBg: #45539D;
+$inactiveText: #A8A8A8;
+$whiteText: #FFFFFF;
+$blackText: #000000;
+
+
+@mixin box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: $myBorder;
+  height: 64px;
+  width: 64px;
+}
+
+@mixin inactive-box {
+  background-color: $inactiveBg;
+  color: $inactiveText;
+}
+
+@mixin active-box {
+  background-color: $activeBg;
+  color: $whiteText;
+}
+
+.main-title {
+  font-weight: 900;
+}
+
+.box-container1 {
+  width: 500px;
+  height: 124px;
+  border: 1px dashed #9747FF;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.box {
+  @include box;
+}
+
+.box2 {
+  &:hover {
+    background-color: $hoverBg;
+  }
+}
+
+.box3 {
+  @include inactive-box;
+}
+
+.box4 {
+  @include active-box;
+}
+
+.auto-layout {
+  border: $myBorder;
+  width: 400px;
+}
+
+.inactive-plus {
+  color: $inactiveText;
+}
+
+.gray-box {
+  @include inactive-box;
+  color: $blackText;
+}
