@@ -1,4 +1,5 @@
 .main-title {
+  font-size: 24px;
   font-weight: 900;
 }
 
@@ -16,36 +17,55 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid #DFD4DF;
+  border: 1px solid #D5D4DF;
   height: 64px;
   width: 64px;
 }
 
-.box2:hover {
+.hover-box:hover {
   background-color: #E9F0F5;
 }
 
-.box3 {
-  background-color: #D5D4DF;
+.disabled-box {
+  background-color: #F2F3F7;
   color: #A8A8A8;
 }
 
-.box4 {
+.active-box {
   background-color: #45539D;
   color: #FFFFFF;
 }
 
 .auto-layout {
-  border: 1px solid #DFD4DF;
+  border: 1px solid #D5D4DF;
   width: 400px;
 }
 
-.inactive-plus {
+.inactive-text {
   color: #A8A8A8;
 }
 
 .gray-box {
-  background-color: #D5D4DF;
+  background-color: #F2F3F7;
   color: #A8A8A8;
   color: #000000;
+}
+
+.calendar-layout {
+  width: 502px;
+  height: 497px;
+  border-radius: 15px;
+  box-shadow: 3px 20px 20px 7px #cecece;
+}
+
+.days {
+  display: flex;
+}
+.days li {
+  font-weight: 600;
+  border: 0;
+}
+
+.dates {
+  display: flex;
 }/*# sourceMappingURL=style.css.map */

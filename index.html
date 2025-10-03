@@ -21,13 +21,13 @@
     <h1 class="main-title mt-5 mb-5">How to..</h1>
     <p>1. Select all 4 components individually</p>
     <div class="box-container1">
-      <div class="box box1">1</div>
-      <div class="box box2">1</div>
-      <div class="box box3">1</div>
-      <div class="box box4">1</div>
+      <div class="box">1</div>
+      <div class="box hover-box">1</div>
+      <div class="box disabled-box">1</div>
+      <div class="box active-box">1</div>
     </div>
   </div>
-  <div class="container">
+  <div class="container mb-5">
     <p class="mt-5">2. Try changing their padding values to change the size of dates</p>
     <div class="auto-layout">
       <div class="row">
@@ -46,6 +46,75 @@
         <div class="col-2 box ms-3">
           <i class='fas fa-arrow-right-long'></i>
         </div>
+    </div>
+  </div>
+
+  <!-- Calendar Layout -->
+  <div class="container mt-5">
+    <div class="calendar-layout">
+      <div class="row">
+        <div class="col-6 mt-3">
+          <h3 class="main-title m-3">May 2023</h3>
+        </div>
+        <div class="col-6">
+          <p class="d-flex justify-content-end m-3">
+            <i class='fas fa-angle-left inactive-text m-3'></i>
+            <i class='fas fa-angle-right m-3'></i>
+          </p>
+        </div>
+      </div>
+      
+      <ul class="days list-unstyled ms-3">
+        <li class="box">Mo</li>
+        <li class="box">Tu</li>
+        <li class="box">We</li>
+        <li class="box">Th</li>
+        <li class="box">Fr</li>
+        <li class="box">Sa</li>
+        <li class="box">Su</li>
+      </ul>
+      <ul class="dates d-flex flex-wrap list-unstyled ms-3">
+        <li class="box">1</li>
+        <li class="box">2</li>
+        <li class="box">3</li>
+        <li class="box">4</li>
+        <li class="box">5</li>
+        <li class="box">6</li>
+        <li class="box">7</li>
+        <li class="box">8</li>
+        <li class="box">9</li>
+        <li class="box">10</li>
+        <li class="box">11</li>
+        <li class="box">12</li>
+        <li class="box">13</li>
+        <li class="box">14</li>
+        <li class="box">15</li>
+        <li class="box">16</li>
+        <li class="box">17</li>
+        <li class="box active-box">18</li>
+        <li class="box">19</li>
+        <li class="box">20</li>
+        <li class="box">21</li>
+        <li class="box">22</li>
+        <li class="box">23</li>
+        <li class="box">24</li>
+        <li class="box">25</li>
+        <li class="box">26</li>
+        <li class="box">27</li>
+        <li class="box">28</li>
+        <li class="box">29</li>
+        <li class="box">30</li>
+        <li class="box">31</li>
+        <li class="box disabled-box">1</li>
+        <li class="box disabled-box">2</li>
+        <li class="box disabled-box">3</li>
+        <li class="box disabled-box">4</li>
+
+      </ul>
+      
+
+
+
     </div>
   </div>
 </body>
